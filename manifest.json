@@ -1,0 +1,23 @@
+{
+    "name": "Velora Music",
+    "short_name": "Velora",
+    "description": "Premium ad-free music streaming for everyone.",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#0a0a0a",
+    "theme_color": "#ff0055",
+    "icons": [
+        {
+            "src": "assets/velora-logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "assets/velora-logo.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
